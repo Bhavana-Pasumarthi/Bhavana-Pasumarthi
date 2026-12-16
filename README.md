@@ -1,24 +1,21 @@
- <div align="center">
+<p align="center">
+  <strong>BHAVANA PASUMARTHI</strong>
+</p>
 
 <p align="center">
-  <strong><big>BHAVANA PASUMARTHI</big></strong>
+  <strong>Computer Science & Engineering Undergraduate</strong>
+  <br>
+  <em>Engineering ideas into reality.</em>
 </p>
-**Computer Science & Engineering Undergraduate**
-
-*Engineering ideas into reality.*
-
-</div>
-
----
 
 ### ABOUT
 
-I'm a Computer Science undergraduate at GITAM, interested in software engineering, artificial intelligence and building practical solutions.
+I'm a Computer Science undergraduate, interested in software engineering, artificial intelligence and building practical solutions.
 
 I enjoy understanding how systems work, experimenting with new technologies and turning ideas into working applications.
 
 
-### TECHNOLOGIES
+### TECHNOLOGIES 
 
 `C` `Python` `Java` `C++`
 

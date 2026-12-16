@@ -1,7 +1,8 @@
  <div align="center">
 
-# BHAVANA PASUMARTHI
-
+<p align="center">
+  <strong><big>BHAVANA PASUMARTHI</big></strong>
+</p>
 **Computer Science & Engineering Undergraduate**
 
 *Engineering ideas into reality.*

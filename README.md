@@ -10,14 +10,14 @@
 
 ---
 
-### / ABOUT
+### ABOUT
 
 I'm a Computer Science undergraduate at GITAM, interested in software engineering, artificial intelligence and building practical solutions.
 
 I enjoy understanding how systems work, experimenting with new technologies and turning ideas into working applications.
 
 
-### / TECHNOLOGIES
+### TECHNOLOGIES
 
 `C` `Python` `Java` `C++`
 
